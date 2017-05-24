@@ -6,7 +6,7 @@ SLiMEnrich requires two mandatory files and two optional files to be uploaded as
 
 ### 1. PPI file
 
-PPI file is the interaction file containing ELM proteins and domain proteins in a csv format that will be used to predict Domain-Motif Interactions. The format of ELM proteins and domains proteins should match the SLiMs and domain file e.g. if PPI file has Uniprot Ids of ELM proteins and domain proteins then the SLiMs file should have Uniprot Ids of proteins in AccNum column and domain file should have Uniprot Ids of proteins in accnum column. 
+PPI file is the interaction file containing SLiM-containing proteins and domain-containing proteins in a csv format that will be used to predict Domain-Motif Interactions. The format of SLiM-containing proteins and domain-containing proteins should match the motif and domain file e.g. if PPI file has Uniprot Ids of SLiM-containing proteins and domain-containing proteins then the motifs file should have Uniprot Ids of proteins in AccNum column and domain file should have Uniprot Ids of proteins in accnum column. 
 
 ### 2. SLiM prediction file
 
