@@ -16,5 +16,6 @@ SliMEnrich can be run in any R environment i.e. R (≥ 3.0.0). It requires diffe
 * install.packages("visNetwork")
 * install.packages("igraph")
 * install.packages("markdown")
+* install.packages("plotly")
 
 **_These packages will be installed upon running the App._**
