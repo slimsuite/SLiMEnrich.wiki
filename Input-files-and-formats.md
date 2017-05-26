@@ -33,4 +33,4 @@ Note: If domain or ELM.Pfam files are not uploaded. App will use the default fil
 
 *Insert schematic of how the data is mapped. This is simpler that the ELM example, which can be moved to the Tutorial*
 
-Fig 5. A schematic representation of the main pipeline. Protein sequences of the target proteins in PPI data were used to predict Eukaryotic Linear Motifs (ELMs) through SLiMProb tool. ELM binding domains (EBDs) and ELM Occurances (ELMOcc) were retrieved from the ELM database (ELMdb). Domain and their respective hProteins were retrieved form SLiMBench tool. Target proteins were mapped to ELMs and Pfam domains which were then mapped to their respective hProteins (potential DMIs). Potential DMIs were then mapped to PPI data to find DMIs captured by PPI dataset. PPI data is then randomized 1000x and mapped to potential DMIs to see if any DMIs are randomly associated and how enriched is a particular PPI dataset for DMI predictions. Results are generated in the form of a histogram showing observed value and P-value of the data. Moreover, Predicted DMIs are used to generate summary statistics and network.
+Fig 5. 
