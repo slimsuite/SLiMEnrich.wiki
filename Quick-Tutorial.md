@@ -1,22 +1,22 @@
 ## Data Retrieval
-### PPIs:
+### 1- PPIs:
 PPI data of the Adenoviridae family was downloaded from PHISTO database [http://www.phisto.org/] (Fig 1).
 
 ![PHISTO](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/phisto.png?raw=true)
 _**Fig 1. Adenoviridae data download from PHISTO database.**_
 
-### SLiMProb Analysis:
+### 2- SLiMProb Analysis (SLiM prediction file):
 SLiMProb was run on viral mProteins using disorder masking feature. mProtein sequences and motif instances file [retrieved from: http://elm.eu.org/downloads.html#instances] were provided to SLiMProb and following command was run.
 
 _**`python slimprob.py motifs=motifs.txt dismask=T seqin=proteins.fas walltime=0 maxsize=0`**_
 
 SLiMProb generated slimprob.occ.csv file which was used as input for the SLiMEnrich.
 
-### Domain file:
+### 3- Domain file:
 List of Domains and their respective proteins was parsed using SeqSuite module of the SLiMSuite with command:
 _**`SeqSuite prog=uniprot `**_
 
-### Motif-Domain file:
+### 4- Motif-Domain file:
 Motif-Domain file was retrieved from ELM database (http://elm.eu.org/index.html).
 
 ## Analysis
@@ -28,4 +28,51 @@ Upload Adenoviridae PPIs and SLiM prediction file and press run to start the app
 
 _**Fig 2. File uploads  A) Upload PPI and SLiMs file.**_
 
+### Step 2: 
+
+Click on different tabs to see the results.
+
+#### 1. Uploaded Data Tab
+
+Uploaded Data tab shows content of the uploaded files (Fig 2). For this example, two files namely adenofamilyPPIs.csv and slimprob.occ.csv were uploaded (available in example folder) (Fig 3).
+
+![content](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/content.png?raw=true)
+
+_**Fig 3. Contents of uploaded files.**_
+
+#### 2. Potential DMIs Tab
+This tab shows all possible DMIs. Results can be downloaded as .csv file through the download button (Fig 4).
+
+![potdmis](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/potentialdmis.png?raw=true)
+
+_**Fig 4. Potential DMIs tab shows all possible DMIs.**_
+
+#### 3.	Predicted DMIs Tab
+This tab shows DMIs predicted in PPI dataset. Results can be downloaded as .csv file through the download button (Fig 5).
+
+![preddmis](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/preddmis.png?raw=true)
+
+_**Fig 5. Predicted DMIs tab shows DMIs captured by PPIs.**_
+
+#### 4. Statistics Tab
+This tab shows number of unique mProteins, motifs, domains and dProteins in predicted DMI dataset in the form of a bar char (Fig 6).
+
+![summaryStats](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/summaryStat.png?raw=true)
+
+_**Fig 6. Summary Statistics. Summary bar chart showing unique number of proteins, motifs and domains involved in predicted DMIs(mouse hover on plot bars to see the numbers).**_
+
+#### 5. Histogram Tab
+Histogram tab shows enrichment in the form of a histogram marking observed and P-values. Histogram might take couple of minutes to return results depending on the data size (Fig 7). 
+
+![histogram](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/hist.png?raw=true)
+
+_**Fig 7. Histogram tab shows histogram, its summary and settings to change the look of the plot**_
+
+
+#### 6. Network Tab
+Network tab shows DMI network of predicted DMIs (Fig 8).
+
+![network](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/network.png?raw=true)
+
+_**Fig 8. Network tab shows DMI network in different layouts. A circular layout is shown where mProtein=red, motif=yellow,domain=purple and dprotein=blue.**_
 
