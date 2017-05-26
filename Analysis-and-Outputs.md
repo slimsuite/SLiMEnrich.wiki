@@ -34,5 +34,6 @@ _**Fig 5. Histogram showing the enrichment. The left panel shows the histogram m
 ## 6- Network
 Network tab shows DMI network using the predicted DMIs (Fig 6).
 
-![network](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/network.png?raw=true)
+![network](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/network_small.png?raw=true)
+
 _**Fig 6. Domain Motif Interaction Network. mProteins are shown in red, motifs in yellow, domains in purple and dProteins  in blue.**_
