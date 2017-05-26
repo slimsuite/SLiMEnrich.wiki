@@ -23,9 +23,8 @@ SliMEnrich can be run in any R environment i.e. R (≥ 3.0.0). It requires diffe
 # How to run SLiMEnrich
 
 * Open slimenrichApp.R in RStudio and press the “Run App” button (Fig 1).
- SLiMEnrich/doc/screenshots/runapp.png
-Fig 1. Running App in RStudio
-* Open the app in browser (Fig 2).
+ 
+![RunningApp](SLiMEnrich/doc/screenshots/runapp.png) the app in browser (Fig 2).
  
 Fig 2. Open App in browser
 
