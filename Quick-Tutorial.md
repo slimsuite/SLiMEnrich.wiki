@@ -8,7 +8,7 @@ _**Fig 1. Adenoviridae data download from PHISTO database.**_
 ### SLiMProb Analysis:
 SLiMProb was run on viral mProteins using disorder masking feature. mProtein sequences and motif instances file [retrieved from: http://elm.eu.org/downloads.html#instances] were provided to SLiMProb and following command was run.
 
-**_> python slimprob.py motifs=motifs.txt dismask=T seqin=proteins.fas walltime=0 maxsize=0_**
+_**`python slimprob.py motifs=motifs.txt dismask=T seqin=proteins.fas walltime=0 maxsize=0`**_
 
 SLiMProb generated slimprob.occ.csv file which was used as input for the SLiMEnrich.
 
