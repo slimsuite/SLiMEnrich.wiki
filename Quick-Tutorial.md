@@ -77,3 +77,9 @@ Network tab shows DMI network of predicted DMIs (Fig 8).
 
 _**Fig 8. Network tab shows DMI network in different layouts. A circular layout is shown where mProtein=red, motif=yellow,domain=purple and dprotein=blue.**_
 
+A schema of the App for example dataset is shown in Fig 9.
+
+![example](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/example.png?raw=true)
+
+_**Fig 9. Workflow of the App for the example dataset.**_
+
