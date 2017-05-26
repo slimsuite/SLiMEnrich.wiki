@@ -1,6 +1,6 @@
 ## Data Retrieval
 ### PPIs:
-PPI data of the Adenoviridae family was downloaded from PHISTO database [http://www.phisto.org/].
+PPI data of the Adenoviridae family was downloaded from PHISTO database [http://www.phisto.org/] (Fig 1).
 
 ![PHISTO](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/phisto.png?raw=true)
 _**Fig 1. Adenoviridae data download from PHISTO database.**_
@@ -18,3 +18,14 @@ _**`SeqSuite prog=uniprot `**_
 
 ### Motif-Domain file:
 Motif-Domain file was retrieved from ELM database (http://elm.eu.org/index.html).
+
+## Analysis
+### Step 1:
+
+Upload Adenoviridae PPIs and SLiM prediction file and press run to start the app (Fig 2).
+
+![runApp](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/run.png?raw=true)
+
+_**Fig 2. File uploads  A) Upload PPI and SLiMs file.**_
+
+
