@@ -1,4 +1,6 @@
 # How SLiMEnrich works?
+Input data mapping is shown in Fig.1.
+
 ![Schema](https://raw.githubusercontent.com/slimsuite/SLiMEnrich/940f089136c3195b8b972619d0608d636bdcb276/doc/images/schema.png)
 
 
