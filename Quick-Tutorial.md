@@ -14,6 +14,7 @@ SLiMProb generated slimprob.occ.csv file which was used as input for the SLiMEnr
 
 ### 3- Domain file:
 List of Domains and their respective proteins was parsed using SeqSuite module of the SLiMSuite with program:
+
 _**`SeqSuite prog=uniprot `**_
 
 ### 4- Motif-Domain file:
