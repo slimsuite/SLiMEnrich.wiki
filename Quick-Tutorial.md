@@ -13,7 +13,7 @@ _**`python slimprob.py motifs=motifs.txt dismask=T seqin=proteins.fas walltime=0
 SLiMProb generated slimprob.occ.csv file which was used as input for the SLiMEnrich.
 
 ### 3- Domain file:
-List of Domains and their respective proteins was parsed using SeqSuite module of the SLiMSuite with command:
+List of Domains and their respective proteins was parsed using SeqSuite module of the SLiMSuite with program:
 _**`SeqSuite prog=uniprot `**_
 
 ### 4- Motif-Domain file:
