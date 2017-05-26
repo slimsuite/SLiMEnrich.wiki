@@ -19,3 +19,15 @@ SliMEnrich can be run in any R environment i.e. R (≥ 3.0.0). It requires diffe
 * install.packages("plotly")
 
 **_These packages will be installed upon running the App._**
+
+# How to run SLiMEnrich
+
+* Open slimenrichApp.R in RStudio and press the “Run App” button (Fig 1).
+ 
+Fig 1. Running App in RStudio
+* Open the app in browser (Fig 2).
+ 
+Fig 2. Open App in browser
+
+* Upload input files and click Run button to start the analysis.
+
