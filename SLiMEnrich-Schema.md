@@ -1,4 +1,4 @@
-# How SLiMEnrich works?
+# Input data mapping
 
 Input data mapping is shown in Fig.1.
 
