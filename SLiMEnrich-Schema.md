@@ -1,3 +1,3 @@
-#How SLiMEnrich works?
+# How SLiMEnrich works?
  
 Fig 5. A schematic representation of the main pipeline. Protein sequences of the target proteins in PPI data were used to predict Eukaryotic Linear Motifs (ELMs) through SLiMProb tool. Motif binding domains (EBDs) and Motif Occurances (ELMOcc) were retrieved from the Motif database (ELMdb). Domain and their respective hProteins were retrieved form SLiMBench tool. Target proteins were mapped to ELMs and Domain domains which were then mapped to their respective hProteins (potential DMIs). Potential DMIs were then mapped to PPI data to find DMIs captured by PPI dataset. PPI data is then randomized 1000x and mapped to potential DMIs to see if any DMIs are randomly associated and how enriched is a particular PPI dataset for DMI predictions. Results are generated in the form of a histogram showing observed value and P-value of the data. Moreover, Predicted DMIs are used to generate summary statistics and network.
