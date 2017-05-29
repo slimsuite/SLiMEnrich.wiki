@@ -23,9 +23,9 @@ Motif-Domain file was retrieved from ELM database (http://elm.eu.org/index.html)
 ## Analysis
 ### Step 1:
 
-Upload Adenoviridae PPIs and SLiM prediction file and press run to start the app (Fig 2).
+Upload Adenoviridae PPIs, SLiM prediction, domain and motif-domain files and press run to start the app (Fig 2).
 
-![runApp](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/run.png?raw=true)
+![uploadfiles](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/uploadallfiles.png?raw=true)
 
 _**Fig 2. File uploads  A) Upload PPI and SLiMs file.**_
 
