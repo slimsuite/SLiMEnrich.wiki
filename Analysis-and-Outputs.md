@@ -4,7 +4,7 @@ SLiMEnrich has six tabs, i.e. Uploaded Data, Potential DMIs, Predicted DMIs, Sta
 ## 1- Uploaded Data:
 This shows the uploaded data of PPI, Domain, Motif-Domain and SLiMs file (Fig 1).
 
-![uploadeddata](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/uploadeddata.png?raw=true)
+![uploadeddata](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/upload_new.png?raw=true)
  _**Fig 1. Uploaded files and their content.**_
 
 ## 2- Potential DMIs
