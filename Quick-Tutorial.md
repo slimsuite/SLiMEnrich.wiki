@@ -37,7 +37,7 @@ Click on different tabs to see the results.
 
 Uploaded Data tab shows content of the uploaded files (Fig 2). For this example, two files namely adenofamilyPPIs.csv and slimprob.occ.csv were uploaded (available in example folder) (Fig 3).
 
-![content](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/content.png?raw=true)
+![content](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/upload_new.png?raw=true)
 
 _**Fig 3. Contents of uploaded files.**_
 
