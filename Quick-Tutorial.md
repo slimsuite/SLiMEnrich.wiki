@@ -37,35 +37,35 @@ Click on different tabs to see the results.
 
 Uploaded Data tab shows content of the uploaded files (Fig 2). For this example, two files namely adenofamilyPPIs.csv and slimprob.occ.csv were uploaded (available in example folder) (Fig 3).
 
-![content](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/content.png?raw=true)
+![content](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/upload_new.png?raw=true)
 
 _**Fig 3. Contents of uploaded files.**_
 
 #### 2. Potential DMIs Tab
 This tab shows all possible DMIs. Results can be downloaded as .csv file through the download button (Fig 4).
 
-![potdmis](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/potentialdmis.png?raw=true)
+![potdmis](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/potentialDMIs_new.png?raw=true)
 
 _**Fig 4. Potential DMIs tab shows all possible DMIs.**_
 
 #### 3.	Predicted DMIs Tab
 This tab shows DMIs predicted in PPI dataset. Results can be downloaded as .csv file through the download button (Fig 5).
 
-![preddmis](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/preddmis.png?raw=true)
+![preddmis](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/predDMIs_new.png?raw=true)
 
 _**Fig 5. Predicted DMIs tab shows DMIs captured by PPIs.**_
 
 #### 4. Statistics Tab
 This tab shows number of unique mProteins, motifs, domains and dProteins in predicted DMI dataset in the form of a bar char (Fig 6).
 
-![summaryStats](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/summaryStat.png?raw=true)
+![summaryStats](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/stat.png?raw=true)
 
 _**Fig 6. Summary Statistics. Summary bar chart showing unique number of proteins, motifs and domains involved in predicted DMIs(mouse hover on plot bars to see the numbers).**_
 
 #### 5. Histogram Tab
 Histogram tab shows enrichment in the form of a histogram marking observed and P-values. Histogram might take couple of minutes to return results depending on the data size (Fig 7). 
 
-![histogram](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/hist.png?raw=true)
+![histogram](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/his_new.png?raw=true)
 
 _**Fig 7. Histogram tab shows histogram, its summary and settings to change the look of the plot**_
 
