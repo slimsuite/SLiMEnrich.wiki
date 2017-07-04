@@ -1,4 +1,7 @@
 ## Data Retrieval
+
+This tutorial uses data from the [`example/`](https://github.com/slimsuite/SLiMEnrich/tree/master/example) directory. This section describes how these data were downloaded/generated. To learn how to run the SLiMEnrich App, skip to the [Analysis section](https://github.com/slimsuite/SLiMEnrich/wiki/Quick-Tutorial#analysis).
+
 ### 1- PPIs:
 PPI data of the Adenoviridae family was downloaded from the [PHISTO database](http://www.phisto.org/) (Fig 1).
 
