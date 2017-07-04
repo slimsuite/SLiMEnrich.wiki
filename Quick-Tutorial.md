@@ -1,6 +1,6 @@
 ## Data Retrieval
 ### 1- PPIs:
-PPI data of the Adenoviridae family was downloaded from PHISTO database [http://www.phisto.org/] (Fig 1).
+PPI data of the Adenoviridae family was downloaded from the [PHISTO database](http://www.phisto.org/) (Fig 1).
 
 ![PHISTO](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/phisto.png?raw=true)
 _**Fig 1. Adenoviridae data download from PHISTO database.**_
