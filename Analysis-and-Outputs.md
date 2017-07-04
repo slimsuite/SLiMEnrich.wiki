@@ -35,11 +35,11 @@ _**Fig 5. Histogram showing the enrichment. The left panel shows the histogram m
 This shows that frequency of ELMs in the predicted DMIs (Fig 6).
 
 ![hist](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/elmdis.png?raw=true)
-_**Fig 6. An interactive chart to show the distribution of ELMs in the predicted DMIs. **_
+_**Fig 6. An interactive chart to show the distribution of ELMs in the predicted DMIs.**_
 
 ## 7- Network
 Network tab shows DMI network using the predicted DMIs (Fig 7).
 
 ![network](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/network_small.png?raw=true)
 
-_**Fig 6. Domain Motif Interaction Network. mProteins are shown in red, motifs in yellow, domains in purple and dProteins  in blue.**_
+_**Fig 7. Domain Motif Interaction Network. mProteins are shown in red, motifs in yellow, domains in purple and dProteins  in blue.**_
