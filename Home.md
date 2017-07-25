@@ -22,7 +22,14 @@ SLiMEnrich is also available via the [SLiMEnrich RShiny Webserver][1].
 
 **Fig 1. A schematic representation of the main pipeline.** Protein sequences of the motif containing proteins (mProteins) in PPI data were used to predict Eukaryotic Linear Motifs (ELMs) through SLiMProb tool. ELM binding domains (EBDs) and ELM Occurances (ELMOcc) were retrieved from the ELM database (ELMdb). Domains and their respective domain containing proteins (dProteins) were parsed using SLiMBench tool.  Proteins were mapped to ELMs and domains which were then mapped to their respective dProteins. This represents the overall pool of the Domain-Motif Interactions (potential DMIs). Potential DMIs were then mapped to PPI data to find DMIs captured by PPI dataset. PPI data is then randomized 1000x and mapped to potential DMIs to see if any DMIs are randomly associated and how enriched is a particular PPI dataset for DMI predictions. Results are generated in the form of a histogram showing observed value and P-value of the data. Moreover, Predicted DMIs are used to generate summary statistics and an interactive DMI network.
 
+## Citing SLiMEnrich
+
+The SLiMEnrich paper is currently under submission. If you use SLiMEnrich in your research, please cite:
+
+**Idrees S, Pérez-Bercoff Å and Edwards RJ (2016).** Predicting molecular mimicry in viruses using computational methods [version 1; not peer reviewed]. **_F1000Research_ 5:2599** (poster) (doi: [10.7490/f1000research.1113345.1][3])
+
 <!-- External Links -->
 
 [1]: http://shiny.slimsuite.unsw.edu.au/SLiMEnrich/
 [2]: https://edwardslab.blogspot.com.au/p/contact.html
+[3]: http://dx.doi.org/10.7490/f1000research.1113345.1
