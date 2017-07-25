@@ -5,4 +5,4 @@
 * [Quick Tutorial](https://github.com/slimsuite/SLiMEnrich/wiki/Quick-Tutorial). Start here. Analysis walkthrough using example data.
 * [SLiMEnrich Input](https://github.com/slimsuite/SLiMEnrich/wiki/Input-files-and-formats). Input data and formatting requirements.
 * [Analysis and Outputs](https://github.com/slimsuite/SLiMEnrich/wiki/Analysis-and-Outputs). Explanations of SLiMEnrich outputs.
-* [Citing SLiMEnrich](https://github.com/slimsuite/SLiMEnrich/wiki/Citing-SLiMEnrich). SLiMEnrich references.
+* [Citing SLiMEnrich](https://github.com/slimsuite/SLiMEnrich/wiki/Citing-SLiMEnrich). SLiMEnrich publications.
