@@ -6,7 +6,7 @@ SLiMEnrich can be used to:
 * Generate predictions for DMI-mediated from a PPI dataset. Predictions are based on known SLiM-Domain interactions.
 * Estimate the False Positive Rate of those DMI predictions.
 
-With a bit of imagination, SLiMEnrich can be adapted to generate and assess predictions for other kinds of interactions. See docs for details or contact us if you need help.
+With a bit of imagination, SLiMEnrich can be adapted to generate and assess predictions for other kinds of interactions. See docs for details or [contact us][2] if you need help.
 
 SLiMEnrich is also available via the [SLiMEnrich RShiny Webserver][1].
 
@@ -25,3 +25,4 @@ SLiMEnrich is also available via the [SLiMEnrich RShiny Webserver][1].
 <!-- External Links -->
 
 [1]: http://shiny.slimsuite.unsw.edu.au/SLiMEnrich/
+[2]: https://edwardslab.blogspot.com.au/p/contact.html
