@@ -35,5 +35,23 @@ SLiMEnrich can either be run interactively via the Shiny App (recommended) or no
 * Step 3. Upload input files and click Run button to start the analysis. See [Tutorial](https://github.com/slimsuite/SLiMEnrich/wiki/Quick-Tutorial) for details.
 
 ## Running SLiMEnrich from the commandline
-_Details to follow._
+### Input files
+SLiMEnrich commandline version requires four files as input i.e. SLiMs file, PPI file, Domain file, Motif-Domain file.
+
+SLiMEnrich can be run from commandline using the following command:
+
+`Rscript SLiMEnrich.R -s slimprob.occ.csv -p ppi.csv -d domain.csv -m motif-domain.csv`
+
+### Output files
+SLiMEnrich generates three folders:
+`ouput folder` contains all the output files such as:
+
+* potentialDMIs.csv - represents overall pool of DMIs
+* predictedDMIs.csv - represents real DMI data
+* summary.csv - provides statistical significance of data i.e. p-value, FDR and E-score
+* Stats.png - shows number of mProteins, Motifs, Domains and dProteins involved in predicted DMIs.
+* Histogram.png - shows the enrichment of DMIs
+`RandomFiles folder` contains 1000 randomized PPI files (rPPI1..rPPI1000) and a randomNumber.csv file which shows the number of DMIs predicted from random PPIs
+
+`Network folder` contains network files. Network.html file can be visualized in any browser.
 
