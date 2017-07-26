@@ -42,6 +42,6 @@ Fig 4. Format of Motif-Domain file retrieved from ELMdb.
 
 Fig 5. A schematic representation of the main pipeline. Black represents the data sources, red arrows points the input files required for SLiMEnrich, green illustrates the working of the App and blue represents the outputs.
 
-> Note: If using default domain and motif-domain files then PPI file should have uniport Ids of the proteins.
+**> Note: If using default domain and motif-domain files then PPI file should have uniport Ids of the proteins.**
 
-> The header of the columns should be same as shown for example dataset.
+**> The header of the columns should be same as shown for example dataset.**
