@@ -23,7 +23,7 @@ This tab shows the actual DMIs that are predicted in the PPI dataset through map
 Fig 3. Predicted DMIs.
 
 ## 4- Summary Statistics
-This tab gives a graphical representation of the unique number of mProteins, motifs,domains and dProteins involved in the predicted DMI dataset (Fig 4).
+This tab gives a graphical representation of the unique number of mProteins, motifs,domains and dProteins involved in the predicted DMI dataset. Numbers can be visualized upon mouse hover on the bars (Fig 4).
 
  ![summaryStats](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/stat.png?raw=true)
 
@@ -37,7 +37,7 @@ The histogram tab shows the background distribution and marks the observed numbe
 Fig 5. Histogram showing the enrichment. The left panel shows the histogram marking the observed and P-value and right panel shows the summary of the histogram.
 
 ## 6- ELM Distribution
-This shows that frequency and Biological function of the ELMs in involved in the predicted DMIs (Fig 6).
+This shows that frequency and Biological function of the ELMs in involved in the predicted DMIs. The frequency of the ELMs can be checked by mouse hover on the bars. Moreover, user can hide/show particular ELMs by left mouse click in the interactive view (Fig 6).
 
 ![hist](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/elmdis.png?raw=true)
 
