@@ -1,6 +1,14 @@
 # How SLiMEnrich works
 ## Input data mapping
-SLiMEnrich maps the mProtein 
+
+SLiMEnrich starts by mapping the mProtein in the PPI file to the AccNum of the SLiMs file (slimprob.occ.csv).
+
+
+
+
+
+
+
 
 
 ![Workflow](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/images/workflow.png?raw=true)
