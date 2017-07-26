@@ -33,7 +33,8 @@ Fig 4. Summary Statistics (bar chart)
 The histogram shows the background distribution and marks the observed number of predicted DMIs and P-value (Fig 5).
 
 ![hist](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/his_new.png?raw=true)
-_**Fig 5. Histogram showing the enrichment. The left panel shows the histogram marking the observed and P-value and right panel shows the summary of the histogram.**_
+
+Fig 5. Histogram showing the enrichment. The left panel shows the histogram marking the observed and P-value and right panel shows the summary of the histogram.
 
 ## 6- ELM Distribution
 This shows that frequency of ELMs in the predicted DMIs (Fig 6).
