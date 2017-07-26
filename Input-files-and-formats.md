@@ -8,7 +8,7 @@ SLiMEnrich requires two mandatory files and two optional files to be uploaded as
 
 PPI file (e.g. adenofamilyPPIs.csv) is the interaction file containing motif-containing proteins (mProteins) and domain-containing proteins (dProteins) in a csv format that will be used to predict Domain-Motif Interactions (DMIs) (Fig 1). 
 
-![PPIfileformat](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/ppiformat.png?raw=true)
+![PPIfileformat](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/ppicsvformat.png?raw=true)
 
 _**Fig 1. Format of PPI file (mProteins=motif containing proteins, dProteins=domain containing proteins)**_
 
