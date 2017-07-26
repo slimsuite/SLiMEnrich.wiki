@@ -10,7 +10,7 @@ PPI file (e.g. adenofamilyPPIs.csv) is the interaction file containing motif-con
 
 ![PPIfileformat](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/ppicsvformat.png?raw=true)
 
-_**Fig 1. Format of PPI file (mProteins=motif containing proteins, dProteins=domain containing proteins)**_
+Fig 1. Format of PPI file (mProteins=motif containing proteins, dProteins=domain containing proteins)
 
 ### 2. SLiM prediction file
 
