@@ -40,6 +40,6 @@ Fig 4. Format of Motif-Domain file.
 
 ![Workflow](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/images/workflow.png?raw=true)
 
-Fig 4. A schematic representation of the main pipeline. Black represents the data sources, red arrows points the input files required for SLiMEnrich, green illustrates the working of the App and blue represents the outputs.
+Fig 5. A schematic representation of the main pipeline. Black represents the data sources, red arrows points the input files required for SLiMEnrich, green illustrates the working of the App and blue represents the outputs.
 
 > Note: If using default domain and motif-domain files then PPI file should have uniport IDs of the proteins.
