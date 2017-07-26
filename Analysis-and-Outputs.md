@@ -16,7 +16,7 @@ The potential DMIs tab shows all possible DMIs through mapping all unique Motif 
 Fig 2. Potential DMIs. 
 
 ## 3- Predicted DMIs
-This tab shows the actual DMIs that are predicted in the PPI dataset through mapping PPIs to the all possible DMIs (potential DMIs) (Fig 3).
+This tab shows the actual DMIs that are predicted in the PPI dataset through mapping mProtein and dProtein in PPIs to the mProtein and dProtein of all possible DMIs (potential DMIs) (Fig 3).
 
 ![preddmis](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/predDMIs_new.png?raw=true)
 
@@ -30,7 +30,7 @@ This tab gives a graphical representation of the unique number of mProteins, mot
 Fig 4. Summary Statistics (bar chart)
 
 ## 5- Histogram
-The histogram tab shows the background distribution and marks the observed number of predicted DMIs and P-value (Fig 5).
+The histogram tab shows the background distribution of the DMIs through a randomization approach and marks the observed number of predicted DMIs and P-value. The purpose is to see how likely are the predicted DMIs being randomly associated thus, lowering the false discovery rate (Fig 5).
 
 ![hist](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/his_new.png?raw=true)
 
