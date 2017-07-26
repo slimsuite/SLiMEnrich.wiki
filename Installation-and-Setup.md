@@ -40,7 +40,7 @@ SLiMEnrich commandline version requires four files as input i.e. SLiMs file, PPI
 
 SLiMEnrich can be run from commandline using the following command:
 
-`Rscript SLiMEnrich.R -s slimprob.occ.csv -p ppi.csv -d domain.csv -m motif-domain.csv`
+`Rscript slimenrich.R -s slimprob.occ.csv -p ppi.csv -d domain.csv -m motif-domain.csv`
 
 ### Output files
 SLiMEnrich generates three folders:
