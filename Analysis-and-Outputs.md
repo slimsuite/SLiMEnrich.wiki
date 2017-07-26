@@ -44,7 +44,7 @@ This shows that frequency and Biological function of the ELMs in involved in the
 Fig 6. An interactive chart to show the distribution of ELMs in the predicted DMIs.
 
 ## 7- Network
-Network tab generates the DMI network using the predicted DMI dataset (Fig 7).
+Network tab generates the DMI network using the predicted DMI dataset. Different network layouts can be selected and network can be explored by dragging and moving nodes (Fig 7).
 
 ![network](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/network_small.png?raw=true)
 
