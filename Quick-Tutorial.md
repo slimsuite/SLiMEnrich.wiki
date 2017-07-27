@@ -11,9 +11,10 @@ The Uniprot Ids of viral proteins (mProtein) and human proteins (dProtein) were 
 
 ![PPI file format](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/ppicsvformat.png)
 
+**Fig 2. Uniprot Ids of viral and human proteins in a csv file format.**
 
 ### 2- SLiMProb Analysis (SLiM prediction file):
-SLiMProb v2.5.0 was run on viral proteins (mProtein) using disorder masking feature. mProtein sequences and motif instances file [retrieved from: http://elm.eu.org/downloads.html#instances] were provided to SLiMProb and following command was run.
+SLiMProb v2.5.0 was run on viral proteins (mProtein) using disorder masking feature. SLiMProb requires two files as input i.e. sequence file and ELM instances file which can be downloaded from [ELM database](http://elm.eu.org/downloads.html#instances). mProtein sequences and motif instances file were provided to SLiMProb and following command was run.
 
 _**`python slimprob.py motifs=motifs.txt dismask=T seqin=proteins.fas walltime=0 maxsize=0`**_
 
@@ -25,16 +26,17 @@ List of Domains and their respective proteins was parsed using SeqSuite module o
 _**`SeqSuite prog=uniprot `**_
 
 ### 4- Motif-Domain file:
-Motif-Domain file was retrieved from ELM database (http://elm.eu.org/index.html).
+
+Motif-Domain file was retrieved from [ELM database](http://elm.eu.org/index.html).
 
 ## Analysis
 ### Step 1:
 
-Upload Adenoviridae PPIs, SLiM prediction, domain and motif-domain files and press run to start the app (Fig 2).
+Upload Adenoviridae PPIs, SLiM prediction, domain and motif-domain files and press run to start the app (Fig 3).
 
 ![uploadfiles](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/uploadallfiles.png?raw=true)
 
-_**Fig 2. File uploads  A) Upload PPI and SLiMs file.**_
+**Fig 3. File uploads  A) Upload PPI and SLiMs file.**
 
 ### Step 2: 
 
@@ -42,39 +44,43 @@ Click on different tabs to see the results.
 
 #### 1. Uploaded Data Tab
 
-Uploaded Data tab shows content of the uploaded files (Fig 2). For this example, two files namely adenofamilyPPIs.csv and slimprob.occ.csv were uploaded (available in example folder) (Fig 3).
+Uploaded Data tab shows content of the uploaded files (Fig 2). For this example, four files namely adenofamilyPPIs.csv, slimprob.occ.csv, domain.csv and motif-domain.tsv were uploaded. Files are available in [example folder](https://github.com/slimsuite/SLiMEnrich/tree/master/example) (Fig 3).
 
 ![content](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/upload_new.png?raw=true)
 
-_**Fig 3. Contents of uploaded files.**_
+**Fig 3. Contents of uploaded files.**
 
 #### 2. Potential DMIs Tab
-This tab shows all possible DMIs. Results can be downloaded as .csv file through the download button (Fig 4).
+This tab shows all possible interactions of mProteins and dProteins mediated by SLiMs (Potential DMIs). A total of 138,397 potential DMIs were predicted for adenoviridae family. These DMIs represents overall pool of the DMIs, ignoring the actual PPI data.
+
+Results can be downloaded as .csv file through the download button (Fig 4).
 
 ![potdmis](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/potentialDMIs_new.png?raw=true)
 
-_**Fig 4. Potential DMIs tab shows all possible DMIs.**_
+**Fig 4. Potential DMIs tab shows all possible DMIs.**
 
 #### 3.	Predicted DMIs Tab
-This tab shows DMIs predicted in PPI dataset. Results can be downloaded as .csv file through the download button (Fig 5).
+This tab shows actual DMIs predicted in a PPI dataset. Out of 138,397 potential DMIs, only 91 DMIs were found to be present in the PPI data.
+Results can be downloaded as .csv file through the download button (Fig 5).
 
 ![preddmis](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/predDMIs_new.png?raw=true)
 
-_**Fig 5. Predicted DMIs tab shows DMIs captured by PPIs.**_
+**Fig 5. Predicted DMIs tab shows DMIs captured by PPIs.**
 
 #### 4. Statistics Tab
-This tab shows number of unique mProteins, motifs, domains and dProteins in predicted DMI dataset in the form of a bar char (Fig 6).
+This tab shows number of unique mProteins, motifs, domains and dProteins involved in predicted DMI dataset in the form of a bar char. A total of 16 unique mProteins interacted via 24 unique motifs with 11 unique domains of 20 dProteins (Fig 6).
 
 ![summaryStats](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/stat.png?raw=true)
 
-_**Fig 6. Summary Statistics. Summary bar chart showing unique number of proteins, motifs and domains involved in predicted DMIs(mouse hover on plot bars to see the numbers).**_
+**Fig 6. Summary Statistics. Summary bar chart showing unique number of proteins, motifs and domains involved in predicted DMIs(mouse hover on plot bars to see the numbers).**
 
 #### 5. Histogram Tab
-Histogram tab shows enrichment in the form of a histogram marking observed and P-values. Histogram might take couple of minutes to return results depending on the data size (Fig 7). 
+Histogram tab shows enrichment in the form of a histogram marking observed and P-values. The observed value is 91 and empirical p-value is 0.922. 
+Histogram might take couple of minutes to return results depending on the data size (Fig 7). 
 
 ![histogram](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/his_new.png?raw=true)
 
-_**Fig 7. Histogram tab shows histogram, its summary and settings to change the look of the plot**_
+**Fig 7. Histogram tab shows histogram, its summary and settings to change the look of the plot**
 
 
 #### 6. Network Tab
