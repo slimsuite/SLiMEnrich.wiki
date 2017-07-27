@@ -44,7 +44,7 @@ Click on different tabs to see the results.
 
 #### 1. Uploaded Data Tab
 
-Uploaded Data tab shows content of the uploaded files (Fig 2). For this example, four files namely adenofamilyPPIs.csv, slimprob.occ.csv, domain.csv and motif-domain.tsv were uploaded. Files are available in [example folder](https://github.com/slimsuite/SLiMEnrich/tree/master/example) (Fig 3).
+Uploaded Data tab shows content of the uploaded files (Fig 2). For this example, four files namely adenofamilyPPIs.csv, slimprob.occ.csv, domain.csv and motif-domain.tsv were uploaded. Files are available in [`example/`](https://github.com/slimsuite/SLiMEnrich/tree/master/example) directory. (Fig 3)
 
 ![content](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/upload_new.png?raw=true)
 
