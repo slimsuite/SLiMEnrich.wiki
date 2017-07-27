@@ -38,7 +38,7 @@ The histogram tab shows the background distribution of the DMIs through a random
 Fig 5. Histogram showing the enrichment. The left panel shows the histogram marking the observed and P-value and right panel shows the summary of the histogram.
 
 ## 6- ELM Distribution
-This shows that frequency and Biological function of the ELMs in involved in the predicted DMIs. The frequency of the ELMs can be visualized in an interactive view. Frequency of each ELM can be checked by mouse hover on the bars. Moreover, user can hide/show particular ELMs by left mouse click in the interactive view (Fig 6).
+This shows the frequency and Biological function of the ELMs in involved in the predicted DMIs. The frequency of the ELMs can be visualized in an interactive view. Frequency of each ELM can be checked by mouse hover on the bars. Moreover, user can hide/show particular ELMs by left mouse click in the interactive view (Fig 6).
 
 ![hist](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/elmdis.png?raw=true)
 
