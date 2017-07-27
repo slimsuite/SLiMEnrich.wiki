@@ -82,17 +82,24 @@ Histogram might take couple of minutes to return results depending on the data s
 
 **Fig 7. Histogram tab shows histogram, its summary and settings to change the look of the plot**
 
+#### 6- ELM Distribution
+This shows the frequency and Biological function of the ELMs in involved in the predicted DMIs. LIG_Rb_pABgroove_1 is more frequently involved in the adenoviridae DMIs. (Fig 6).
 
-#### 6. Network Tab
-Network tab shows DMI network of predicted DMIs (Fig 8).
+![hist](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/elmdis.png?raw=true)
+
+**Fig 8. An interactive chart to show the distribution of ELMs in the predicted DMIs **
+
+
+#### 7. Network Tab
+Network tab shows DMI network of predicted DMIs (Fig 9).
 
 ![network](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/network.png?raw=true)
 
-_**Fig 8. Network tab shows DMI network in different layouts. A circular layout is shown where mProtein=red, motif=yellow,domain=purple and dprotein=blue.**_
+**Fig 9. Network tab shows DMI network in different layouts. A circular layout is shown where mProtein=red, motif=yellow,domain=purple and dprotein=blue**
 
-A schema of the App for example dataset is shown in Fig 9.
+A schema of the App for example dataset is shown in Fig 10.
 
 ![example](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/example.png?raw=true)
 
-_**Fig 9. Workflow of the App for the example dataset.**_
+**Fig 10. Workflow of the App for the example dataset.**
 
