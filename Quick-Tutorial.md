@@ -48,7 +48,7 @@ Uploaded Data tab shows content of the uploaded files (Fig 2). For this example,
 
 ![content](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/upload_new.png?raw=true)
 
-**Fig 3. Contents of uploaded files.**
+**Fig 3. Content of uploaded files.**
 
 #### 2. Potential DMIs Tab
 This tab shows all possible interactions of mProteins and dProteins mediated by SLiMs (Potential DMIs). A total of 138,397 potential DMIs were predicted for adenoviridae family. These DMIs represents overall pool of the DMIs, ignoring the actual PPI data.
