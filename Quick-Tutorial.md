@@ -13,7 +13,7 @@ The Uniprot Ids of viral proteins (mProtein) and human proteins (dProtein) were 
 
 
 ### 2- SLiMProb Analysis (SLiM prediction file):
-SLiMProb was run on viral mProteins using disorder masking feature. mProtein sequences and motif instances file [retrieved from: http://elm.eu.org/downloads.html#instances] were provided to SLiMProb and following command was run.
+SLiMProb v2.5.0 was run on viral proteins (mProtein) using disorder masking feature. mProtein sequences and motif instances file [retrieved from: http://elm.eu.org/downloads.html#instances] were provided to SLiMProb and following command was run.
 
 _**`python slimprob.py motifs=motifs.txt dismask=T seqin=proteins.fas walltime=0 maxsize=0`**_
 
