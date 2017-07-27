@@ -2,7 +2,7 @@
 SLiMEnrich has seven tabs, i.e. Uploaded Data, Potential DMIs, Predicted DMIs, Statistics, Histogram, ELM distribution and Network. Each tab can be clicked to visualize the required results. 
 
 ## 1- Uploaded Data:
-This tab shows the content of the uploaded files. Here, we have uploaded four files i.e. SLiMs, PPIs, Domain and Motif-Domain. Files are available in `example\` folder (Fig 1).
+This tab shows the content of the uploaded files. Here, we have uploaded four files i.e. SLiMs, PPIs, Domain and Motif-Domain. Files are available in [`example\`](https://github.com/slimsuite/SLiMEnrich/tree/master/example) folder (Fig 1).
 
 ![uploadeddata](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/upload_new.png?raw=true)
  
