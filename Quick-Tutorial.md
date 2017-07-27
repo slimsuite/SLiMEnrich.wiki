@@ -87,7 +87,7 @@ This shows the frequency and Biological function of the ELMs in involved in the 
 
 ![hist](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/elmdis.png?raw=true)
 
-**Fig 8. An interactive chart to show the distribution of ELMs in the predicted DMIs **
+**Fig 8. An interactive chart to show the distribution of ELMs in the predicted DMIs.**
 
 
 #### 7. Network Tab
