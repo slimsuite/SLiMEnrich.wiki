@@ -4,9 +4,13 @@ This tutorial uses data from the [`example/`](https://github.com/slimsuite/SLiME
 
 ### 1- PPIs:
 PPI data of the Adenoviridae family was downloaded from the [PHISTO database](http://www.phisto.org/) (Fig 1).
-
 ![PHISTO](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/phisto.png?raw=true)
-_**Fig 1. Adenoviridae data download from PHISTO database.**_
+**Fig 1. Adenoviridae data downloaded from PHISTO database.**
+
+The Uniprot Ids of viral proteins (mProtein) and human proteins (dProtein) were extracted in a new csv file (Fig 2).
+
+![PPI file format](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/ppicsvformat.png)
+
 
 ### 2- SLiMProb Analysis (SLiM prediction file):
 SLiMProb was run on viral mProteins using disorder masking feature. mProtein sequences and motif instances file [retrieved from: http://elm.eu.org/downloads.html#instances] were provided to SLiMProb and following command was run.
