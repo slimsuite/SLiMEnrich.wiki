@@ -30,7 +30,7 @@ Domain file is a csv file that has the domains and their respective proteins in 
 Fig 3. An example Domain file retrieved from uniprot.
 
 ### 4. Motif-Domain file
-Motif-Domain file contains Eukaryotic Linear Motifs (ELMs) and their binding domain partners downloaded from ELMdb (Dinkel et al. 2016). User can upload their own motif-domain data or can opt to use the available file in data folder (i.e.motif-domain.tsv) which will automatically load if not uploaded by user. The two column required by the App are ELMIdentifier which represents the ELM Ids and InteractionDomainId which represents that ELM interacting domains (Fig 4).
+Motif-Domain file contains Eukaryotic Linear Motifs (ELMs) and their binding domain partners downloaded from ELMdb (Dinkel et al. 2016). User can upload their own motif-domain data or can opt to use the available file in data folder (i.e.motif-domain.tsv) which will automatically load if not uploaded by user. The two column required by the App are ELMIdentifier which represents the ELM Ids and InteractionDomainId which represents the ELM interacting domains (Fig 4).
 
 ![MotifDomainfile](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/motifdomaincsvformat.png)
 
