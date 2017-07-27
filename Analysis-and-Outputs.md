@@ -9,14 +9,15 @@ This tab simply shows the content of the uploaded files. For this example, we ha
 Fig 1. Uploaded files and their content.
 
 ## 2- Potential DMIs
-The potential DMIs tab shows all possible DMIs through mapping all unique Motif containing proteins (mProteins) to all unique domain containing proteins (dProteins). This represents the overall pool of the DMIs, ignoring the actual PPI data (Fig 2).
+The potential DMIs tab shows all possible DMIs through mapping all unique Motif containing proteins (mProteins) to all unique domain containing proteins (dProteins). This represents the overall pool of the DMIs, ignoring the actual PPI data.
+For more details on how mapping is done refer to [Input Data Mapping](https://github.com/slimsuite/SLiMEnrich/wiki/SLiMEnrich-Schema#input-data-mapping) (Fig 2).
 
 ![potentialdmis](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/potentialDMIs_new.png?raw=true)
 
 Fig 2. Potential DMIs. 
 
 ## 3- Predicted DMIs
-This tab shows the actual DMIs that are predicted in the PPI dataset through mapping mProtein and dProtein in PPIs to the mProtein and dProtein of all possible DMIs (potential DMIs) (Fig 3).
+This tab shows the actual DMIs that are predicted in the PPI dataset through mapping mProtein and dProtein in PPIs to the mProtein and dProtein of all possible DMIs (potential DMIs). For more details on how mapping is done refer to [Input Data Mapping](https://github.com/slimsuite/SLiMEnrich/wiki/SLiMEnrich-Schema#input-data-mapping) (Fig 3).
 
 ![preddmis](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/predDMIs_new.png?raw=true)
 
