@@ -14,7 +14,7 @@ For more details of how mapping is done, refer to [Input Data Mapping](https://g
 
 ![potentialdmis](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/potentialDMIs_new.png?raw=true)
 
-**Fig 2. Potential DMIs. **
+**Fig 2. Potential DMIs.**
 
 ## 3- Predicted DMIs
 This tab shows the actual DMIs that are predicted in the PPI dataset through mapping mProtein and dProtein in PPIs to the mProtein and dProtein of all possible DMIs (potential DMIs). For more details of how mapping is done, refer to [Input Data Mapping](https://github.com/slimsuite/SLiMEnrich/wiki/SLiMEnrich-Schema#input-data-mapping) (Fig 3).
