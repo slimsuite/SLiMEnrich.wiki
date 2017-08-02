@@ -18,7 +18,7 @@ SLiMEnrich is also available via the [SLiMEnrich RShiny Webserver][1].
 
 ## How SLiMEnrich works
 
-![Schema](https://raw.githubusercontent.com/slimsuite/SLiMEnrich/940f089136c3195b8b972619d0608d636bdcb276/doc/images/flowchart_new.png)
+![Schema](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/images/flowchart_new.png)
 
 **Fig 1. A schematic representation of the main pipeline.** PPI data is provided by the user as a set of pairwise putative motif-containing proteins (`mProteins`) and their domain-containing interaction partners (`dProteins`). A second file provides predictions of motifs (`ELMs`) within the `mProtein` sequences, which can be performed with [SLiMProb](http://rest.slimsuite.unsw.edu.au/slimprob). Pfam `Domains` were extracted from `Uniprot` for the `dProteins`. ELM-binding domains (`EBDs`) were retrieved from the ELM database (`ELMdb`). Motif predictions and `EBDs` are then used to establish all possible `mProtein`-`ELM`-`Domain`-`dProtein` links, which represents the overall pool of possible Domain-Motif Interactions (potential DMIs). Potential DMIs were then mapped to PPI data to find the `Predicted DMIs` captured by PPI dataset. PPI data is then randomised (shuffled) 1000 times and re-mapped to potential DMIs to determine the background distribution of predicted DMIs in the case of random association. This distribution is compared to the real PPI data to determine its enrichment for DMI predictions. Results are generated in the form of a histogram showing observed value and P-value of the data. In addition, predicted DMIs are used to generate summary statistics and an interactive DMI network.
 
