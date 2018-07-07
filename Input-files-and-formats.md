@@ -37,6 +37,6 @@ Motif-Domain file contains Eukaryotic Linear Motifs (ELMs) and their binding dom
 Fig 4. Format of Motif-Domain file retrieved from ELMdb.
 
 
-**> Note: If using default domain and motif-domain files then PPI file should have uniport Ids of the proteins.**
+**> Note: If using default domain and motif-domain files then PPI file should have Uniprot accession numbers of the proteins.**
 
 **> The header of the columns should be same as shown for the example dataset.**
