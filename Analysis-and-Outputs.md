@@ -79,6 +79,7 @@ This tab generates a visualisation of the [predicted DMI](https://github.com/sli
 
 
 <a name="help" />
+
 ## 9- Help
 The final tab shows the [**README**](https://github.com/slimsuite/SLiMEnrich/blob/master/README.md) and summarises the other tab contents, even when **Hide tab info text** is checked.
 
