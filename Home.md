@@ -1,5 +1,5 @@
 # SLiMEnrich
-The SLiMEnrich App allows users to predict Domain-Motif Interactions (DMIs) from Protein-Protein Interaction data (PPI) and to estimate the background distribution of expected DMI by chance through a randomisation approach. A visual schematic is provided in [Fig 1](https://github.com/slimsuite/SLiMEnrich/wiki#how-slimenrich-works), below.
+SLiMEnrich is a framework assessing the enrichment of domain-motif interactions in protein-protein interaction (PPI) data, implemented as a Shiny App and standalone R script. SLiMEnrich will identify or predict Domain-Motif Interactions (DMIs) from PPI data and estimate the background distribution of expected DMI by chance through a [randomisation approach](https://github.com/slimsuite/SLiMEnrich/wiki/Randomisation). Enrichment statistics and known/predicted DMI found in the PPI are [output to the user](https://github.com/slimsuite/SLiMEnrich/wiki/Analysis-and-Outputs). A visual schematic of SLiMEnrich is provided in [Fig 1](https://github.com/slimsuite/SLiMEnrich/wiki#how-slimenrich-works), below.
 
 SLiMEnrich can be used to:
 * Estimate the enrichment of SLiM-mediated DMI in a given PPI dataset.
@@ -8,13 +8,18 @@ SLiMEnrich can be used to:
 
 With a bit of imagination, SLiMEnrich can be adapted to generate and assess predictions for other kinds of interactions. See docs for details or [contact us][2] if you need help.
 
-SLiMEnrich is also available via the [SLiMEnrich RShiny Webserver][1].
+SLiMEnrich is available via the [SLiMEnrich RShiny Webserver][1] and can be run using `Rscript` from the commandline. For commandline options, please run:
+
+```
+Rscript slimenrich.R -h
+```
 
 ## SLiMEnrich Documentation
 * [Installation and Setup](https://github.com/slimsuite/SLiMEnrich/wiki/Installation-and-Setup). How to run SLiMEnrich locally.
 * [Quick Tutorial](https://github.com/slimsuite/SLiMEnrich/wiki/Quick-Tutorial). Start here. Analysis walkthrough using example data.
 * [SLiMEnrich Input](https://github.com/slimsuite/SLiMEnrich/wiki/Input-files-and-formats). Input data and formatting requirements.
 * [Analysis and Outputs](https://github.com/slimsuite/SLiMEnrich/wiki/Analysis-and-Outputs). Explanations of SLiMEnrich outputs.
+* [Randomisation and Statistics](https://github.com/slimsuite/SLiMEnrich/wiki/Randomisation). Details of the SLiMEnrich calculations.
 
 ## How SLiMEnrich works
 
