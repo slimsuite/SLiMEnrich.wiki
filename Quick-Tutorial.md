@@ -1,6 +1,13 @@
-## Data Retrieval
+## Example data walkthrough
+A walkthrough for the updated SLiMEnrich app will be added here. In the meantime, visit the [Shiny server](http://shiny.slimsuite.unsw.edu.au/SLiMEnrich/), or:
 
-This tutorial uses data from the [`example/`](https://github.com/slimsuite/SLiMEnrich/tree/master/example) directory. This section describes how these data were downloaded/generated. To learn how to run the SLiMEnrich App, skip to the [Analysis section](https://github.com/slimsuite/SLiMEnrich/wiki/Quick-Tutorial#analysis).
+1. Clone the [GitHub repository](https://github.com/slimsuite/SLiMEnrich) or [download the release code](https://github.com/slimsuite/SLiMEnrich/releases/latest).
+2. Make sure [RStudio](https://www.rstudio.com/) is installed, then double-click on `SLiMEnrich.Rproj` to open the SLiMEnrich project.
+3. Open the `ui.R` or `server.R` file in RStudio and **Run App**.
+
+Then follow the instructions to load the example data and work through the [analysis and output](Analysis-and-Outputs) tabs. If anything is unclear, please [get in touch](https://edwardslab.blogspot.com.au/p/contact.html).
+
+<!-- This tutorial uses data from the [`example/`](https://github.com/slimsuite/SLiMEnrich/tree/master/example) directory. This section describes how these data were downloaded/generated. To learn how to run the SLiMEnrich App, skip to the [Analysis section](https://github.com/slimsuite/SLiMEnrich/wiki/Quick-Tutorial#analysis).
 
 ### 1- PPIs:
 PPI data of the Adenoviridae family was downloaded from the [PHISTO database](http://www.phisto.org/) (Fig 1).
@@ -101,5 +108,5 @@ A schema of the App for example dataset is shown in Fig 10.
 
 ![example](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/example.png?raw=true)
 
-**Fig 10. Workflow of the App for the example dataset.**
+**Fig 10. Workflow of the App for the example dataset.** -->
 

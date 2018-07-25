@@ -1,3 +1,6 @@
+_This page is undergoing revision. In the meantime, please see the [Quick Tutorial](Quick-Tutorial) or contact us if you get stuck._
+
+<!--
 # Downloading SLiMEnrich
 The recommended way to download/install SLiMEnrich is by [cloning the git repository](https://help.github.com/articles/which-remote-url-should-i-use/) ([https://github.com/slimsuite/SLiMEnrich.git](https://github.com/slimsuite/SLiMEnrich.git)), which will make it easy to update in future. Alternatively, the current release is can be downloaded as [a zip file](https://github.com/slimsuite/SLiMEnrich/archive/master.zip). 
 
@@ -56,4 +59,5 @@ SLiMEnrich generates three folders:
 `RandomFiles folder` which contains 1000 randomized PPI files (rPPI1..rPPI1000) and a randomNumber.csv file which shows the number of DMIs predicted from random PPIs
 
 `Network folder` contains network files. Network.html file can be visualized in any browser.
+-->
 

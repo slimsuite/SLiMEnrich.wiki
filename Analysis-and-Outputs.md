@@ -58,7 +58,7 @@ Clicking **SETTINGS** will open options for customising the histogram. The bin s
 * **Convert to distribution of estimated real DMI** will subtract the random DMI counts from the predicted DMI to generate a distribution of estimated real DMI.
 
 
-![hist](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/his_new.png?raw=true)
+![hist](screenshots/elmcdomain-histogram.png)
 
 <a name="motifs" />
 
