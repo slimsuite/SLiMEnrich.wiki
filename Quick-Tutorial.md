@@ -7,106 +7,98 @@ A walkthrough for the updated SLiMEnrich app will be added here. In the meantime
 
 Then follow the instructions to load the example data and work through the [analysis and output](Analysis-and-Outputs) tabs. If anything is unclear, please [get in touch](https://edwardslab.blogspot.com.au/p/contact.html).
 
-<!-- This tutorial uses data from the [`example/`](https://github.com/slimsuite/SLiMEnrich/tree/master/example) directory. This section describes how these data were downloaded/generated. To learn how to run the SLiMEnrich App, skip to the [Analysis section](https://github.com/slimsuite/SLiMEnrich/wiki/Quick-Tutorial#analysis).
+### Adenoviridae Example Data
 
-### 1- PPIs:
-PPI data of the Adenoviridae family was downloaded from the [PHISTO database](http://www.phisto.org/) (Fig 1).
-![PHISTO](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/phisto.png?raw=true)
-**Fig 1. Adenoviridae data downloaded from PHISTO database.**
+This tutorial uses PPI data from the [`data/`](https://github.com/slimsuite/SLiMEnrich/tree/master/data) directory. Run SLiMEnrich and follow steps in Fig 1.For this example analysis, we have selected ELMc-Domain strategy.
 
-The Uniprot Ids of viral proteins (mProtein) and human proteins (dProtein) were extracted in a new csv file (Fig 2).
+![](screenshots/walkthrough.png)
 
-![PPI file format](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/ppicsvformat.png)
+<br />
 
-**Fig 2. Uniprot Ids of viral and human proteins in a csv file format.**
-
-### 2- SLiMProb Analysis (SLiM prediction file):
-SLiMProb v2.5.0 was run on viral proteins (mProtein) using disorder masking feature. SLiMProb requires two files as input i.e. sequence file and ELM instances file which can be downloaded from [ELM database](http://elm.eu.org/downloads.html#instances). mProtein sequences and motif instances file were provided to SLiMProb and following command was run.
-
-_**`python slimprob.py motifs=motifs.txt dismask=T seqin=proteins.fas walltime=0 maxsize=0`**_
-
-SLiMProb generated slimprob.occ.csv file which was used as input for the SLiMEnrich.
-
-### 3- Domain file:
-List of Domains and their respective proteins was parsed using SeqSuite module of the SLiMSuite with program:
-
-_**`SeqSuite prog=uniprot `**_
-
-### 4- Motif-Domain file:
-
-Motif-Domain file was retrieved from [ELM database](http://elm.eu.org/index.html).
-
-## Analysis
-### Step 1:
-
-Upload Adenoviridae PPIs, SLiM prediction, domain and motif-domain files and press run to start the app (Fig 3).
-
-![uploadfiles](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/uploadallfiles.png?raw=true)
-
-**Fig 3. File uploads  A) Upload PPI and SLiMs file.**
-
-### Step 2: 
-
-Click on different tabs to see the results.
+**Fig 1. Running example data.**
+<br />
 
 #### 1. Uploaded Data Tab
 
-Uploaded Data tab shows content of the uploaded files (Fig 2). For this example, four files namely adenofamilyPPIs.csv, slimprob.occ.csv, domain.csv and motif-domain.tsv were uploaded. Files are available in [`example/`](https://github.com/slimsuite/SLiMEnrich/tree/master/example) directory. (Fig 3)
+Uploaded Data tab shows content of the uploaded files (Fig 2). For this example, following default data is loaded:
 
-![content](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/upload_new.png?raw=true)
+1. Adenoviridae PPIs
+2. Known instances of ELMs
+3. DMIs (retrieved from ELM)
+4. Pfam Domains (parsed from Uniprot)
 
-**Fig 3. Content of uploaded files.**
+
+Files are available in [`data/`](https://github.com/slimsuite/SLiMEnrich/tree/master/data) directory. (Fig 2)
+
+![](screenshots/loadedData.png)
+
+**Fig 2. Default files loaded for Adenoviridae analysis.**
+<br />
 
 #### 2. Potential DMIs Tab
-This tab shows all possible interactions of mProteins and dProteins mediated by SLiMs (Potential DMIs). A total of 138,397 potential DMIs were predicted for adenoviridae family. These DMIs represents overall pool of the DMIs, ignoring the actual PPI data.
 
-Results can be downloaded as .csv file through the download button (Fig 4).
+This tab shows all possible interactions of mProteins and dProteins mediated by SLiMs (Potential DMIs). A total of 18 potential DMIs (11 Non-redundant) were predicted for adenoviridae family. These DMIs represents overall pool of the DMIs, ignoring the actual PPI data.
 
-![potdmis](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/potentialDMIs_new.png?raw=true)
+Results can be downloaded as .csv file through the download button (Fig 3).
 
-**Fig 4. Potential DMIs tab shows all possible DMIs.**
+![](screenshots/elmc-domainpotDMI.png)
+
+**Fig 3. Potential DMIs tab shows all possible DMIs.**
+<br />
 
 #### 3.	Predicted DMIs Tab
-This tab shows actual DMIs predicted in a PPI dataset. Out of 138,397 potential DMIs, only 91 DMIs were found to be present in the PPI data.
-Results can be downloaded as .csv file through the download button (Fig 5).
 
-![preddmis](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/predDMIs_new.png?raw=true)
+This tab shows actual DMIs predicted in a PPI dataset. Out of 7 potential DMIs, 5 (4 Non-redundant) DMIs were found to be present in the PPI data.
+Results can be downloaded as .csv file through the download button (Fig 4).
 
-**Fig 5. Predicted DMIs tab shows DMIs captured by PPIs.**
+![](screenshots/predictedDMIs.png)
 
-#### 4. Statistics Tab
-This tab shows number of unique mProteins, motifs, domains and dProteins involved in predicted DMI dataset in the form of a bar char. A total of 16 unique mProteins interacted via 24 unique motifs with 11 unique domains of 20 dProteins (Fig 6).
+**Fig 4. Predicted DMIs tab shows DMIs captured by PPIs.**
+<br />
 
-![summaryStats](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/stat.png?raw=true)
+#### 4. Summary Tab
 
-**Fig 6. Summary Statistics. Summary bar chart showing unique number of proteins, motifs and domains involved in predicted DMIs(mouse hover on plot bars to see the numbers).**
+This tab shows number of unique mProteins, motifs, domains and dProteins involved in predicted DMI dataset in the form of a bar char. A total of 3 unique mProteins interacted via 4 unique motifs with 4 unique domains of 5 dProteins (Fig 5).
+
+![](screenshots/elmc-domainsummary.png)
+
+**Fig 5. Summary Statistics. Summary bar chart showing unique number of proteins, motifs and domains involved in predicted DMIs (mouse hover on plot bars to see the numbers).**
+<br />
 
 #### 5. Histogram Tab
-Histogram tab shows enrichment in the form of a histogram marking observed and P-values. The observed value is 91 and empirical p-value is 0.922. 
-Histogram might take couple of minutes to return results depending on the data size (Fig 7). 
 
-![histogram](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/his_new.png?raw=true)
+Histogram tab shows enrichment in the form of a histogram marking observed and P-values. The observed value is 5 and empirical p-value is 0.002. 
+Histogram might take couple of minutes to return results depending on the data size (Fig 6). 
 
-**Fig 7. Histogram tab shows histogram, its summary and settings to change the look of the plot**
+![](screenshots/elmcdomain-histogram.png)
 
-#### 6- ELM Distribution
-This shows the frequency and Biological function of the ELMs in involved in the predicted DMIs. LIG_Rb_pABgroove_1 is more frequently involved in the adenoviridae DMIs. (Fig 6).
+**Fig 6. Histogram tab shows histogram, its summary and settings to change the look of the plot**
+<br />
 
-![hist](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/elmdis.png?raw=true)
+#### 6- Motifs
 
-**Fig 8. An interactive chart to show the distribution of ELMs in the predicted DMIs.**
+This shows the frequency and proportion of ELMs involved in the predicted DMIs. LIG_Rb_pABgroove_1 and LIG_Rb_LxCxE_1 are more frequently involved in the adenoviridae DMIs. (Fig 7).
+
+![](screenshots/elmc-domainMotifs.png)
+
+**Fig 7. An interactive chart to show the distribution of ELMs in the predicted DMIs.**
+<br />
+
+#### 7- Domains
+
+This shows the frequency proportion of Domains involved in the predicted DMIs. Retinoblastoma-associated protein B domains (PF01857 & PF01857) are more frequently involved in the adenoviridae DMIs. (Fig 8).
+
+![](screenshots/elmc-domainDomains.png)
+
+**Fig 8. An interactive chart to show the distribution of Domains in the predicted DMIs.**
+<br />
 
 
-#### 7. Network Tab
+#### 8. Network Tab
+
 Network tab shows DMI network of predicted DMIs (Fig 9).
 
-![network](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/network.png?raw=true)
+![](screenshots/elmc-domainNetwork.png)
 
-**Fig 9. Network tab shows DMI network in different layouts. A circular layout is shown where mProtein=red, motif=yellow,domain=purple and dprotein=blue**
-
-A schema of the App for example dataset is shown in Fig 10.
-
-![example](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/example.png?raw=true)
-
-**Fig 10. Workflow of the App for the example dataset.** -->
-
+**Fig 9. Network tab shows DMI network in different layouts. A circular layout is shown where mProtein=red, motif=yellow, domain=purple and dprotein=blue**
+<br />
