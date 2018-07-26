@@ -25,21 +25,21 @@ This tab shows the content of the four uploaded files used for analysis: PPIs, D
 ## 2- Potential DMIs
 This tab shows all possible DMIs for the loaded PPI data by mapping all possibe `mProtein`-`Motif`-`Domain`-`dProtein` links from the loaded data, where `mProtein` and `dProtein` are both found in the PPI data, but not necessarily interacting with each other. This represents the overall pool of the DMIs, given the proteins (but ignoring the actual interactions) in the PPI data. For more details of how mapping is done, refer to [Input Data Mapping](https://github.com/slimsuite/SLiMEnrich/wiki/SLiMEnrich-Schema#input-data-mapping). By default, all possible links will be shown. To reduce to the set of non-redundant `mProtein`-`dProtein` pairs, check the **Show NR potential DMI** box.
 
-![potentialdmis](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/potentialDMIs_new.png?raw=true)
+![potentialdmis](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/potentialDMIs.png)
 
 <a name="predicted" />
 
 ## 3- Predicted DMIs
 This tab shows the actual DMIs that are identified (when restricting to known ELM interactions) or predicted in the PPI dataset through mapping `mProtein` and `dProtein` PPI pairs to `mProtein`-`dProtein` pairs in the set of [Potential DMIs](https://github.com/slimsuite/SLiMEnrich/wiki/Analysis-and-Outputs/#potential) (i.e. all possible DMIs. For more details of how mapping is done, refer to [Input Data Mapping](https://github.com/slimsuite/SLiMEnrich/wiki/SLiMEnrich-Schema#input-data-mapping). By default, all possible links will be shown. To reduce to the set of non-redundant `mProtein`-`dProtein` pairs used for calculations, check the **Show NR predicted DMI** box.
 
-![preddmis](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/predDMIs_new.png?raw=true)
+![preddmis](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/predictedDMIs.png)
 
 <a name="summary" />
 
 ## 4- Summary
 This tab gives a graphical representation of the unique number of `mProtein`, `Motif`, `Domain` and `dProtein` identifiers involved in the [predicted DMI](https://github.com/slimsuite/SLiMEnrich/wiki/Analysis-and-Outputs/#predicted) dataset. Numbers can be visualised upon mouse hover on the bars. Colours match the [Network](https://github.com/slimsuite/SLiMEnrich/wiki/Analysis-and-Outputs/#network) output.
 
- ![summaryStats](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/stat.png?raw=true)
+ ![summaryStats](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/summary.png)
 
 <a name="histogram" />
 
@@ -65,19 +65,21 @@ Clicking **SETTINGS** will open options for customising the histogram. The bin s
 ## 6- Motifs
 This shows the frequency of each `Motif` identified involved in the [predicted DMIs](https://github.com/slimsuite/SLiMEnrich/wiki/Analysis-and-Outputs/#predicted) and the total proportion of predicted `mProtein`-`dProtein` DMIs that were linked via that motif. Frequencies can be visualised in a bar chart by clicking **INTERACTIVE VIEW**.
 
-![hist](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/elmdis.png?raw=true)
+![motifs](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/Motifs.png)
 
 <a name="domains" />
 
 ## 7- Domains
 This shows the frequency of each `Domain` identified involved in the [predicted DMIs](https://github.com/slimsuite/SLiMEnrich/wiki/Analysis-and-Outputs/#predicted) and the total proportion of predicted `mProtein`-`dProtein` DMIs that were linked via that domain. Frequencies can be visualised in a bar chart by clicking **INTERACTIVE VIEW**.
 
+![domains](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/Domains.png)
+
 <a name="network" />
 
 ## 8- Network
 This tab generates a visualisation of the [predicted DMI](https://github.com/slimsuite/SLiMEnrich/wiki/Analysis-and-Outputs/#predicted) network. Different network layouts can be selected and the network can be explored by dragging and moving nodes. Colours match those used in the [summary](https://github.com/slimsuite/SLiMEnrich/wiki/Analysis-and-Outputs/#summary) tab.
 
-![network](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/network_small.png?raw=true)
+![network](https://github.com/slimsuite/SLiMEnrich/blob/master/doc/screenshots/Network.png)
 
 **NOTE:** SLiMEnrich will display whatever identifiers have been used for DMI mapping. (ELM, Pfam and Uniprot by default.) For accessible network labels, please use accessible input data, e.g. HGNC gene symbols for `mProtein` and `dProtein` fields. Due to the inherent risks of errors and failing to keep up-to-date, SLiMEnrich does not perform any identifier mapping.
 
